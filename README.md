@@ -8,6 +8,10 @@ News Explorer is a responsive React application that lets users search for recen
 
 [Backend API](https://api.news-explorer-mykeram.mooo.com/)
 
+[Backend source repository](https://github.com/MykeRam/news-explorer-backend)
+
+TripleTen accepted the final project on November 19, 2026. The Stage 3 frontend was merged into `main` on November 20. [Final review and pull request](https://github.com/MykeRam/news-explorer-frontend/pull/2#issuecomment-7017954086)
+
 ## Features
 
 - Search for recent English-language articles using the News API
@@ -19,8 +23,6 @@ News Explorer is a responsive React application that lets users search for recen
 - Save and remove articles and summarize their search keywords
 - Navigate with responsive desktop, tablet, and mobile layouts
 
-Stage 3 has been submitted to TripleTen and is awaiting instructor review. [Pull request #2](https://github.com/MykeRam/news-explorer-frontend/pull/2) compares `stage-3-frontend-auth` with `main` and remains unmerged until approval.
-
 ## Backend integration
 
 - `MainApi.js` uses Fetch and `response.json()` for registration, login, profile, and saved-article requests.
@@ -30,7 +32,7 @@ Stage 3 has been submitted to TripleTen and is awaiting instructor review. [Pull
 - Saved counts and keyword rankings update after successful changes. URL-less search results use stable content-based IDs; identical entries are deduplicated.
 - Shared application settings and constants are stored in `src/utils/config.js`.
 
-The frontend uses React Router 5 and builds for the root path on Google Cloud. Production HTTPS deployment and final checks are complete; instructor review remains pending.
+The frontend uses React Router 5 and builds for the root path. In production, keyword searches use the News API proxy. Account and saved-article requests go to the separately deployed Express API.
 
 ## Technologies
 
