@@ -15,12 +15,12 @@ function About() {
             About the author
           </h2>
           <p className="about__paragraph">
-            I&apos;m Michael Ramirez, a software engineering student focused on
-            building accessible, responsive web applications.
+            I&apos;m Michael Ramirez. I completed TripleTen&apos;s Software Engineering
+            program and build accessible, responsive web applications.
           </p>
           <p className="about__paragraph">
-            News Explorer brings together the React, API, authentication, and
-            deployment skills I developed throughout the TripleTen program.
+            News Explorer was my final project. It brings together React, API
+            integration, user authentication, and cloud deployment.
           </p>
         </div>
       </div>
