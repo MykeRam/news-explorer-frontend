@@ -27,7 +27,7 @@ The Nginx SPA fallback serves `/saved-news` directly. Hashed assets are cached; 
 
 Add `https://news-explorer-mykeram.mooo.com` to the backend's existing comma-separated `CORS_ALLOWED_ORIGINS` in its VM environment, preserving the other allowed origins. Restart `news-explorer` and verify a preflight with this exact Origin returns Access-Control-Allow-Origin.
 
-Do not reinstall the backend dependencies from an older lockfile: the VM has a body-parser security patch, while backend PR #3 remains open. Deploy that dependency update separately after its review.
+The backend lockfile on `main` pins `body-parser` to `1.20.9` for the security fix. Use a backend revision that includes that merge when installing production dependencies. [Merged backend PR #3](https://github.com/MykeRam/news-explorer-backend/pull/3)
 
 ## Acceptance checks
 
